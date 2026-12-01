@@ -21,11 +21,11 @@
     "test:templates": "tsx scripts/mockTemplates.mts"
   },
   "devDependencies": {
-    "@types/node": "^24.13.3",
-    "oxfmt": "^0.68.0",
-    "oxlint": "^1.83.0",
+    "@types/node": "^24.19.4",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "tsx": "^4.19.3",
     "typescript": "~6.0.2"
   },
-  "packageManager": "pnpm@11.5.0"
+  "packageManager": "pnpm@11.29.0"
 }
